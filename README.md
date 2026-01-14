@@ -1,4 +1,11 @@
-## Hi there 👋
+### Hi, I'm Vidya 👋
+
+I'm a Computer Applications & Mathematics student, currently learning
+programming and problem-solving.
+
+- 🌱 Learning: Python, C++, Data Structures
+- 🎯 Focus: Strong fundamentals & clean code
+
 
 <!--
 **vidyaaxiom/vidyaaxiom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
